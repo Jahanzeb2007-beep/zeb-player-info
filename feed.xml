@@ -4,7 +4,7 @@
   <id>https://jahanzeb2007-beep.github.io/zeb-player-info/</id>
   <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/"/>
   <link rel="self" href="https://jahanzeb2007-beep.github.io/zeb-player-info/feed.xml"/>
-  <updated>2026-11-28T07:30:55+00:00</updated>
+  <updated>2026-11-30T13:27:03+00:00</updated>
   <entry>
     <title>Wide audio format support added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats</id>
@@ -25,13 +25,6 @@
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures"/>
     <updated>2026-11-22T00:00:00Z</updated>
     <summary>One-handed control without hunting for buttons.</summary>
-  </entry>
-  <entry>
-    <title>Vertical clip export added</title>
-    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#clip-export</id>
-    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#clip-export"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Short clips ready for social media with balanced loudness, saved to a folder you pick.</summary>
   </entry>
   <entry>
     <title>Audio Studio added</title>

@@ -1,6 +1,6 @@
 {
-  "registry_hash": "6e026e0a76277a8e235270aa99c5552f3665dff171db3b58b2f561c8ed81cd7e",
-  "last_modified": "2026-11-28T07:30:55+00:00",
+  "registry_hash": "540403f8fb572588fce5c53a88aeca972d8a1c0282536a05371bb4e322db2f93",
+  "last_modified": "2026-11-30T13:27:03+00:00",
   "app": {
     "name": "ZEB Player",
     "tagline": "Play everything. Privately.",
@@ -40,14 +40,6 @@
       "name": "Audio Studio",
       "summary": "Sound effects and tuning for your videos and music.",
       "benefit": "Make dialogue clearer or music richer to suit your headphones or speaker.",
-      "status": "in_development",
-      "added": "2026-11-22"
-    },
-    {
-      "id": "clip-export",
-      "name": "Vertical clip export",
-      "summary": "Cut a part of a video and save it as a vertical 1080x1920 clip.",
-      "benefit": "Short clips ready for social media with balanced loudness, saved to a folder you pick.",
       "status": "in_development",
       "added": "2026-11-22"
     },
@@ -149,21 +141,6 @@
     },
     {
       "subject": "Audio Studio",
-      "predicate": "hasStatus",
-      "object": "In development"
-    },
-    {
-      "subject": "ZEB Player",
-      "predicate": "provides",
-      "object": "Vertical clip export"
-    },
-    {
-      "subject": "Vertical clip export",
-      "predicate": "delivers",
-      "object": "Short clips ready for social media with balanced loudness, saved to a folder you pick."
-    },
-    {
-      "subject": "Vertical clip export",
       "predicate": "hasStatus",
       "object": "In development"
     },

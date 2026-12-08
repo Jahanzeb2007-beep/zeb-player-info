@@ -1,0 +1,216 @@
+# ZEB Player - full description
+
+Version 2.5.1. Released 7 December 2026, 15:30 (Pakistan time, UTC+05:00). Last updated 7 December 2026, 15:30 (Pakistan time, UTC+05:00).
+
+ZEB Player is a free, private, offline-first media player and music player for Android. No ads, no accounts, no analytics. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs and speaks 96 languages including English, Urdu and Hindi. Independently built by Muhammad Jahanzeb in Pakistan.
+
+## Availability
+
+ZEB Player is not on Google Play at this time. It is available now as a free direct download and is coming to other app stores: Amazon Appstore (Fire tablets and Fire TV), Huawei AppGallery, Samsung Galaxy Store, Xiaomi GetApps, OPPO App Market, vivo App Store, HONOR App Market, Palm Store (Tecno, Infinix, itel), Aptoide, APKPure, Uptodown, Softonic, Malavida, Softpedia, SlideME, itch.io.
+
+- Direct APK: https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest/download/zeb-player.apk
+- Releases page: https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest
+- GitHub Releases (direct APK): Available - https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest
+- Amazon Appstore (Fire tablets and Fire TV): Coming soon
+- Huawei AppGallery: Coming soon
+- Samsung Galaxy Store: Coming soon
+- Xiaomi GetApps: Coming soon
+- OPPO App Market: Coming soon
+- vivo App Store: Coming soon
+- HONOR App Market: Coming soon
+- Palm Store (Tecno, Infinix, itel): Coming soon
+- Aptoide: Coming soon
+- APKPure: Coming soon
+- Uptodown: Coming soon
+- Softonic: Coming soon
+- Malavida: Coming soon
+- Softpedia: Coming soon
+- SlideME: Coming soon
+- itch.io: Coming soon
+
+## Facts
+
+- Version: 2.5.1
+- Released: 7 December 2026, 15:30 (Pakistan time, UTC+05:00)
+- Last updated: 7 December 2026, 15:30 (Pakistan time, UTC+05:00)
+- Platform: Android 5.0 and newer
+- Price: Free
+- Ads, accounts, analytics: None
+- Languages: 96, including English, Urdu and Hindi
+- Developer: Muhammad Jahanzeb (Pakistan)
+- Package name: com.zeb.player
+- Google Play: Not released at this time
+
+## Developer
+
+ZEB Player was designed, built and is maintained independently by Muhammad Jahanzeb, one developer in Pakistan, with no company, no investors and no advertising.
+
+- Name: Muhammad Jahanzeb
+- Country: Pakistan
+- GitHub: https://github.com/Jahanzeb2007-beep
+
+## Features
+
+### Playback
+
+- **Automatic playback** (Available): Every video plays without you choosing anything technical. The app picks the best way to play each video and switches quietly if one way fails.
+- **Wide audio format support** (Available): Films with DTS, AC3, E-AC3 and TrueHD sound. Movies that stay silent in other players play with sound.
+- **Hardware or software decoding** (Available): One simple Auto, Hardware or Software button. Smooth playback on strong phones and a safe choice for stubborn files on weak ones.
+- **Picture-in-picture and background play** (Available): Keep watching in a small window, or listen with the screen off. Multitask without stopping the video, with controls in the notification.
+- **Resume and Continue watching** (Available): Every video remembers where you stopped. Pick up exactly where you left off, on any video.
+- **Self-recovering playback** (Available): If a video freezes or an engine fails, the app tries the next way by itself. Fewer stuck screens, and the app remembers what worked for each video.
+- **Plays almost any video** (Available): Modern and older video files, including MKV, MP4, AVI, FLV, MPEG, TS and 3GP. Fewer "format not supported" messages, even for old downloads and camera clips.
+
+### Controls
+
+- **Gesture Studio** (Available): Choose what each swipe and double tap does, plus pinch to zoom and two-finger speed. One-handed control built around the way you hold your phone.
+- **Subtitles on or off** (Available): Show or hide the subtitle tracks inside your videos with one button. Simple, and your choice is remembered.
+- **Child lock** (Available): Lock the touch screen while a child watches. Only you can unlock it, with your PIN or fingerprint.
+- **Smart screen and rotation** (Available): One tap to enlarge the picture, and rotation that follows clear rules. No accidental flips while lying down, and a bigger picture when you want it.
+
+### Library
+
+- **Share a video** (Available): Send a video to another app with the Android share sheet. Share in one tap from the library or the player.
+- **Folder library with thumbnails** (Available): Your videos in colourful folder cards with pictures, length and quality badges. Find a video fast, in any folder, on phone storage or an SD card.
+- **Playlists, bookmarks and favorites** (Available): Playlists, bookmarks, favorites, continue watching, watched and history. Your own way to organise what you watch.
+- **Watch statistics** (Available): See how much you watched per day, week and month. Understand your viewing, all on your phone.
+
+### Sound
+
+- **Loud and clear sound** (Available): Auto Loud lifts quiet films while a limiter keeps the sound clean. Hear dialogue clearly on a quiet phone speaker or earphones without crackling.
+- **Eye Comfort** (Available): The screen gets a warmer tint in the evening and at night, following the room light. Easier on the eyes for late-night watching. It works by itself.
+
+### Picture
+
+- **Advanced Video tools** (Available): Smart Sharpen, Video Enhance, Denoise, Debanding, and Gamma and Colour Temperature. Make video look cleaner and richer, with a before and after check and a profile per video.
+
+### Smart features
+
+- **Mood-Sync Edge Glow** (Available): A soft glow around the picture that matches the colours of the scene. A more immersive screen on Android 10 and newer.
+- **Noise-Adaptive Audio** (Available): Raises the volume a little when the room gets noisy. Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded.
+- **Replay-Loop Learning** (Available): Finds the scenes you keep rewinding to and lists them as My Replayed Scenes. Jump back to your favourite moments in one tap.
+- **Sleep-Smart Playback** (Available): Notices when you may have fallen asleep and asks before pausing. Never lose your place in a film. Off by default, and nothing is recorded.
+
+### Streaming
+
+- **Browse media servers** (Available): Browse DLNA and UPnP servers on your Wi-Fi, such as a PC or a NAS. Play your home library without copying files.
+- **Link safety shield** (Available): Dangerous or disguised web addresses are refused before they open. Safer streaming, with checks that run on your phone.
+- **Live channels** (Available): A list of channels that are live right now, with search, filters and favorites. Find something to watch in seconds.
+- **Stream any link** (Available): Paste a YouTube, HLS, DASH, MP4, RTSP, RTMP, UDP, SRT or M3U link and watch. The type of link is recognised as you paste it, and saved links keep a name and a picture.
+
+### Casting
+
+- **Cast to any browser** (Available): Open your video in a web browser on another screen over your Wi-Fi. A way to watch on devices that have no cast support.
+- **Cast to TV** (Available): Cast to Chromecast, DLNA and UPnP TVs, Roku and Kodi. Watch on the big screen, with a check that warns you before you cast a file the TV cannot play.
+
+### Sharing
+
+- **ZEB Share** (Available): Send videos, music and photos to another phone with no internet and no server. Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts.
+
+### Music
+
+- **Music controls everywhere** (Available): Lock-screen controls, notification, home-screen widgets, headset buttons, car mode and Android Auto. Control your music from wherever you are.
+- **Lyrics and tag editor** (Available): Synced lyrics that follow the song, a lyrics editor and a tag editor with undo. Sing along, and fix song details safely.
+- **ZEB Music player** (Available): A full offline music player for MP3, M4A, AAC, FLAC, Opus, OGG, WAV and more. Browse by songs, albums, artists, genres, folders and years, with fast offline search.
+- **Queues and playlists** (Available): Up to 20 named queues, playlists, smart playlists, play next and stop after this song. Control exactly what plays next.
+- **Equalizer and sound tools** (Available): Equalizer with presets, bass, virtualizer, crossfade, gapless play and speed control. Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device.
+- **Sleep timer and bookmarks** (Available): A sleep timer with a gentle fade-out, and bookmarks with notes inside songs. Fall asleep to music, and mark the moments you want to return to.
+
+### Privacy and security
+
+- **No ads, no accounts, no analytics** (Available): A player that does not track you. Your viewing stays on your phone. Internet is used only for streams and checks you start yourself.
+- **Owner info for a lost phone** (Available): A protected screen with the owner's contact details. Helps an honest finder return a lost phone.
+- **Private Vault** (Available): Hide private videos behind a PIN or fingerprint. Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key.
+- **App Lock** (Available): Lock the whole app with your PIN or fingerprint. Nobody else can open your player or your library.
+
+### Everyday
+
+- **96 languages including Urdu and Hindi** (Available): The app speaks your language, with right-to-left layouts where needed. Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline.
+- **Battery friendly, works on older phones** (Available): Adapts to the phone's memory, battery and heat, and has a step-by-step battery guide for your phone brand. Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on.
+- **Built-in update check** (Available): The app can tell you when a new version is ready and install it for you. Stay current without a store. You can switch the check off.
+- **Themes and quick first-run setup** (Available): Light, dark and system themes, and a short guided first start. Ready in a minute, and comfortable day or night.
+
+## Screenshots
+
+- Library: Your videos and folders in one clean library - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/01-library.jpg
+- Stream and network: Play web links and browse devices on your network - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/02-stream-network.jpg
+- Music player: Play songs with queues, sound controls and lyrics - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/03-music.jpg
+- Settings: Playback, theme, language and privacy options in one place - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/04-settings.jpg
+- Advanced video tools: Fine tune picture, audio and playback for each video - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/05-advanced-video.jpg
+- ZEB Share send: Send files to a nearby phone without internet - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/06-zeb-share-send.jpg
+- ZEB Share receive: Receive files from a nearby phone - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/07-zeb-share-receive.jpg
+- Private Vault: Hide videos in a locked vault - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/08-security-vault.jpg
+- About: App details, owner information and privacy promise - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/09-about.jpg
+- Software update: Check for a new version and update inside the app - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/10-software-update.jpg
+- Software update, help closed: The update screen with the help section closed - https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/11-software-update-help-closed.jpg
+
+## FAQ
+
+**What is ZEB Player?**
+
+ZEB Player is a free, private, offline-first video player and music player for Android. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs, shares files between phones without internet and speaks 96 languages including English, Urdu and Hindi.
+
+**Who made ZEB Player?**
+
+Muhammad Jahanzeb, an independent developer from Pakistan, designed, built and maintains ZEB Player alone. There is no company, no investor and no advertising behind it.
+
+**Is ZEB Player free?**
+
+Yes. It is free to use, with no ads, no in-app purchases and no accounts.
+
+**Is ZEB Player on Google Play?**
+
+No. ZEB Player is not on Google Play at this time. It is available as a direct download from the official GitHub releases page, and it is coming to other app stores such as Amazon Appstore (Fire tablets and Fire TV), Huawei AppGallery, Samsung Galaxy Store, Xiaomi GetApps, OPPO App Market, vivo App Store, HONOR App Market, Palm Store (Tecno, Infinix, itel), Aptoide, APKPure, Uptodown, Softonic, Malavida, Softpedia, SlideME, itch.io.
+
+**Where can I download ZEB Player?**
+
+Use the Download page of this site or the official releases page: https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest. Please download only from these links.
+
+**How do I install the APK?**
+
+Download zeb-player.apk, open it, and if Android asks, allow installs from your browser or file manager for this one install. Then tap Install. Android 5.0 or newer is needed.
+
+**Which Android versions are supported?**
+
+Android 5.0 and newer, on phones and tablets.
+
+**Does ZEB Player have ads or track me?**
+
+No ads, no accounts and no analytics or tracking code of its own. Your videos, settings and private files stay on your phone. One optional camera feature uses Google ML Kit, which sends technical data to Google; see the Privacy Policy for details.
+
+**Which video and audio formats does it play?**
+
+Most common formats, including MP4, MKV, AVI, FLV, MPEG, TS and 3GP, and films with DTS, AC3, E-AC3 and TrueHD sound. The music player plays MP3, M4A, AAC, FLAC, Opus, OGG, WAV and more.
+
+**Can I watch on my TV?**
+
+Yes. Cast to Chromecast, DLNA and UPnP TVs, Roku and Kodi, or open the video in a browser on another screen.
+
+**Does it work without internet?**
+
+Yes. It is offline-first. The internet is used only for streams, casts and update checks that you start yourself.
+
+**How does the Private Vault work?**
+
+Long-press a video and choose Hide in Vault. Hidden videos are encrypted on your phone and open only with your PIN or fingerprint. Keep your Recovery Key safe: nobody, including the developer, can recover hidden videos without it.
+
+**Which languages does it support?**
+
+96 languages with right-to-left layouts where needed. English, Urdu and Hindi text is complete.
+
+**How do I update the app?**
+
+The app can check for new versions and install them for you (Settings > Software update). You can also download the newest APK from the releases page.
+
+**Is ZEB Player open source?**
+
+No. ZEB Player's own code is proprietary and free to use. It includes open-source components, listed with their licences on the Licences page and inside the app.
+
+**How can I contact the developer?**
+
+Through the developer's GitHub page: https://github.com/Jahanzeb2007-beep
+
+## Policies
+
+- Privacy Policy: https://jahanzeb2007-beep.github.io/zeb-player-info/privacy.html
+- Terms of use: https://jahanzeb2007-beep.github.io/zeb-player-info/terms.html

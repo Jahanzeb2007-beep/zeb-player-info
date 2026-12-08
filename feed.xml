@@ -1,57 +1,318 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>ZEB Player updates</title>
+  <subtitle>Play everything. Privately.</subtitle>
   <id>https://jahanzeb2007-beep.github.io/zeb-player-info/</id>
   <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/"/>
   <link rel="self" href="https://jahanzeb2007-beep.github.io/zeb-player-info/feed.xml"/>
-  <updated>2026-12-02T04:27:54+00:00</updated>
+  <updated>2026-12-07T15:30:00+05:00</updated>
+  <author><name>Muhammad Jahanzeb</name><uri>https://github.com/Jahanzeb2007-beep</uri></author>
+  <entry>
+    <title>ZEB Player 2.5.1 released</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html#v2-5-1</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html#v2-5-1"/>
+    <updated>2026-12-07T15:30:00+05:00</updated>
+    <summary>ZEB Player 2.5.1 is out as a free direct download with 43 features. ZEB Player is not on Google Play at this time. Coming to other app stores.</summary>
+  </entry>
+  <entry>
+    <title>ZEB Share added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#zeb-share</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#zeb-share"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts.</summary>
+  </entry>
+  <entry>
+    <title>Plays almost any video added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#wide-formats</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#wide-formats"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Fewer &quot;format not supported&quot; messages, even for old downloads and camera clips.</summary>
+  </entry>
+  <entry>
+    <title>Themes and quick first-run setup added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#themes-setup</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#themes-setup"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Ready in a minute, and comfortable day or night.</summary>
+  </entry>
+  <entry>
+    <title>Stream any link added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#stream-links</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#stream-links"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>The type of link is recognised as you paste it, and saved links keep a name and a picture.</summary>
+  </entry>
+  <entry>
+    <title>Watch statistics added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#statistics</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#statistics"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Understand your viewing, all on your phone.</summary>
+  </entry>
+  <entry>
+    <title>Built-in update check added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#software-update</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#software-update"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Stay current without a store. You can switch the check off.</summary>
+  </entry>
+  <entry>
+    <title>Sleep-Smart Playback added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#sleep-smart</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#sleep-smart"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Never lose your place in a film. Off by default, and nothing is recorded.</summary>
+  </entry>
+  <entry>
+    <title>Self-recovering playback added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#self-recovery</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#self-recovery"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Fewer stuck screens, and the app remembers what worked for each video.</summary>
+  </entry>
+  <entry>
+    <title>Smart screen and rotation added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#rotation-screen</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#rotation-screen"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>No accidental flips while lying down, and a bigger picture when you want it.</summary>
+  </entry>
+  <entry>
+    <title>Resume and Continue watching added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#resume-continue</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#resume-continue"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Pick up exactly where you left off, on any video.</summary>
+  </entry>
+  <entry>
+    <title>Replay-Loop Learning added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#replay-learning</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#replay-learning"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Jump back to your favourite moments in one tap.</summary>
+  </entry>
+  <entry>
+    <title>Playlists, bookmarks and favorites added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#playlists-favorites</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#playlists-favorites"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Your own way to organise what you watch.</summary>
+  </entry>
+  <entry>
+    <title>Picture-in-picture and background play added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#pip-background</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#pip-background"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Multitask without stopping the video, with controls in the notification.</summary>
+  </entry>
+  <entry>
+    <title>Noise-Adaptive Audio added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#noise-adaptive</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#noise-adaptive"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded.</summary>
+  </entry>
+  <entry>
+    <title>Sleep timer and bookmarks added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-timer</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-timer"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Fall asleep to music, and mark the moments you want to return to.</summary>
+  </entry>
+  <entry>
+    <title>Equalizer and sound tools added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-sound</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-sound"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device.</summary>
+  </entry>
+  <entry>
+    <title>Queues and playlists added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-queues</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-queues"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Control exactly what plays next.</summary>
+  </entry>
+  <entry>
+    <title>ZEB Music player added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-player</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-player"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Browse by songs, albums, artists, genres, folders and years, with fast offline search.</summary>
+  </entry>
+  <entry>
+    <title>Lyrics and tag editor added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-lyrics</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-lyrics"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Sing along, and fix song details safely.</summary>
+  </entry>
+  <entry>
+    <title>Music controls everywhere added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-everywhere</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-everywhere"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Control your music from wherever you are.</summary>
+  </entry>
+  <entry>
+    <title>Live channels added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#live-channels</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#live-channels"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Find something to watch in seconds.</summary>
+  </entry>
+  <entry>
+    <title>Link safety shield added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#link-safety</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#link-safety"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Safer streaming, with checks that run on your phone.</summary>
+  </entry>
+  <entry>
+    <title>Folder library with thumbnails added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#folder-library</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#folder-library"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Find a video fast, in any folder, on phone storage or an SD card.</summary>
+  </entry>
+  <entry>
+    <title>Eye Comfort added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#eye-comfort</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#eye-comfort"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Easier on the eyes for late-night watching. It works by itself.</summary>
+  </entry>
+  <entry>
+    <title>Mood-Sync Edge Glow added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#edge-glow</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#edge-glow"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>A more immersive screen on Android 10 and newer.</summary>
+  </entry>
+  <entry>
+    <title>Hardware or software decoding added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#decoding-switch</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#decoding-switch"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Smooth playback on strong phones and a safe choice for stubborn files on weak ones.</summary>
+  </entry>
+  <entry>
+    <title>Child lock added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#child-lock</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#child-lock"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Only you can unlock it, with your PIN or fingerprint.</summary>
+  </entry>
+  <entry>
+    <title>Cast to TV added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-tv</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-tv"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Watch on the big screen, with a check that warns you before you cast a file the TV cannot play.</summary>
+  </entry>
+  <entry>
+    <title>Cast to any browser added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-browser</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-browser"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>A way to watch on devices that have no cast support.</summary>
+  </entry>
+  <entry>
+    <title>Battery friendly, works on older phones added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#battery-friendly</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#battery-friendly"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on.</summary>
+  </entry>
+  <entry>
+    <title>App Lock added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#app-lock</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#app-lock"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Nobody else can open your player or your library.</summary>
+  </entry>
+  <entry>
+    <title>Advanced Video tools added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#advanced-video</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#advanced-video"/>
+    <updated>2026-12-07T00:00:00+05:00</updated>
+    <summary>Make video look cleaner and richer, with a before and after check and a profile per video.</summary>
+  </entry>
+  <entry>
+    <title>Share a video added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#share-video</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#share-video"/>
+    <updated>2026-12-06T00:00:00+05:00</updated>
+    <summary>Share in one tap from the library or the player.</summary>
+  </entry>
+  <entry>
+    <title>Browse media servers added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#dlna-browse</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#dlna-browse"/>
+    <updated>2026-12-06T00:00:00+05:00</updated>
+    <summary>Play your home library without copying files.</summary>
+  </entry>
+  <entry>
+    <title>Private Vault added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#secure-vault</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#secure-vault"/>
+    <updated>2026-11-28T00:00:00+05:00</updated>
+    <summary>Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key.</summary>
+  </entry>
+  <entry>
+    <title>Owner info for a lost phone added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#owner-info</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#owner-info"/>
+    <updated>2026-11-28T00:00:00+05:00</updated>
+    <summary>Helps an honest finder return a lost phone.</summary>
+  </entry>
   <entry>
     <title>Wide audio format support added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats"/>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <summary>Movies that stay silent in other players are meant to play with sound.</summary>
+    <updated>2026-11-24T00:00:00+05:00</updated>
+    <summary>Movies that stay silent in other players play with sound.</summary>
   </entry>
   <entry>
-    <title>Subtitles added</title>
+    <title>Subtitles on or off added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Watch foreign films with subtitles you choose.</summary>
+    <updated>2026-11-22T00:00:00+05:00</updated>
+    <summary>Simple, and your choice is remembered.</summary>
   </entry>
   <entry>
-    <title>Touch gestures added</title>
+    <title>Gesture Studio added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>One-handed control without hunting for buttons.</summary>
+    <updated>2026-11-22T00:00:00+05:00</updated>
+    <summary>One-handed control built around the way you hold your phone.</summary>
   </entry>
   <entry>
-    <title>Audio Studio added</title>
-    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-studio</id>
-    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-studio"/>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <summary>Make dialogue clearer or music richer to suit your headphones or speaker.</summary>
+    <title>Loud and clear sound added</title>
+    <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-loud</id>
+    <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-loud"/>
+    <updated>2026-11-22T00:00:00+05:00</updated>
+    <summary>Hear dialogue clearly on a quiet phone speaker or earphones without crackling.</summary>
   </entry>
   <entry>
     <title>No ads, no accounts, no analytics added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design"/>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>Your viewing stays on your phone. Internet is used only for streams you start yourself.</summary>
+    <updated>2026-11-20T00:00:00+05:00</updated>
+    <summary>Your viewing stays on your phone. Internet is used only for streams and checks you start yourself.</summary>
   </entry>
   <entry>
-    <title>English, Urdu and Hindi added</title>
+    <title>96 languages including Urdu and Hindi added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages"/>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <summary>Menus in English, Urdu and Hindi, working fully offline.</summary>
+    <updated>2026-11-20T00:00:00+05:00</updated>
+    <summary>Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline.</summary>
   </entry>
   <entry>
     <title>Automatic playback added</title>
     <id>https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback</id>
     <link href="https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback"/>
-    <updated>2026-11-20T00:00:00Z</updated>
+    <updated>2026-11-20T00:00:00+05:00</updated>
     <summary>The app picks the best way to play each video and switches quietly if one way fails.</summary>
   </entry>
 </feed>

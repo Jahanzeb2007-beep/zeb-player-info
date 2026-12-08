@@ -1,0 +1,10 @@
+/* TEAM */
+Developer: Muhammad Jahanzeb
+Role: Independent developer and creator
+Location: Pakistan
+GitHub: https://github.com/Jahanzeb2007-beep
+
+/* SITE */
+Last update: 2026-12-07
+Languages: English, Urdu, Hindi
+App: ZEB Player 2.5.1

@@ -1,0 +1,324 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "ZEB Player updates",
+  "home_page_url": "https://jahanzeb2007-beep.github.io/zeb-player-info/",
+  "feed_url": "https://jahanzeb2007-beep.github.io/zeb-player-info/feed.json",
+  "description": "ZEB Player is a free, private, offline-first media player and music player for Android. No ads, no accounts, no analytics. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs and speaks 96 languages including English, Urdu and Hindi. Independently built by Muhammad Jahanzeb in Pakistan.",
+  "language": "en",
+  "authors": [
+    {
+      "name": "Muhammad Jahanzeb",
+      "url": "https://github.com/Jahanzeb2007-beep"
+    }
+  ],
+  "items": [
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html#v2-5-1",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html#v2-5-1",
+      "title": "ZEB Player 2.5.1 released",
+      "content_text": "ZEB Player 2.5.1 is out as a free direct download with 43 features. ZEB Player is not on Google Play at this time. Coming to other app stores.",
+      "date_published": "2026-12-07T15:30:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#zeb-share",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#zeb-share",
+      "title": "ZEB Share added",
+      "content_text": "Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#wide-formats",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#wide-formats",
+      "title": "Plays almost any video added",
+      "content_text": "Fewer \"format not supported\" messages, even for old downloads and camera clips.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#themes-setup",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#themes-setup",
+      "title": "Themes and quick first-run setup added",
+      "content_text": "Ready in a minute, and comfortable day or night.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#stream-links",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#stream-links",
+      "title": "Stream any link added",
+      "content_text": "The type of link is recognised as you paste it, and saved links keep a name and a picture.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#statistics",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#statistics",
+      "title": "Watch statistics added",
+      "content_text": "Understand your viewing, all on your phone.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#software-update",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#software-update",
+      "title": "Built-in update check added",
+      "content_text": "Stay current without a store. You can switch the check off.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#sleep-smart",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#sleep-smart",
+      "title": "Sleep-Smart Playback added",
+      "content_text": "Never lose your place in a film. Off by default, and nothing is recorded.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#self-recovery",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#self-recovery",
+      "title": "Self-recovering playback added",
+      "content_text": "Fewer stuck screens, and the app remembers what worked for each video.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#rotation-screen",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#rotation-screen",
+      "title": "Smart screen and rotation added",
+      "content_text": "No accidental flips while lying down, and a bigger picture when you want it.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#resume-continue",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#resume-continue",
+      "title": "Resume and Continue watching added",
+      "content_text": "Pick up exactly where you left off, on any video.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#replay-learning",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#replay-learning",
+      "title": "Replay-Loop Learning added",
+      "content_text": "Jump back to your favourite moments in one tap.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#playlists-favorites",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#playlists-favorites",
+      "title": "Playlists, bookmarks and favorites added",
+      "content_text": "Your own way to organise what you watch.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#pip-background",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#pip-background",
+      "title": "Picture-in-picture and background play added",
+      "content_text": "Multitask without stopping the video, with controls in the notification.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#noise-adaptive",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#noise-adaptive",
+      "title": "Noise-Adaptive Audio added",
+      "content_text": "Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-timer",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-timer",
+      "title": "Sleep timer and bookmarks added",
+      "content_text": "Fall asleep to music, and mark the moments you want to return to.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-sound",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-sound",
+      "title": "Equalizer and sound tools added",
+      "content_text": "Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-queues",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-queues",
+      "title": "Queues and playlists added",
+      "content_text": "Control exactly what plays next.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-player",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-player",
+      "title": "ZEB Music player added",
+      "content_text": "Browse by songs, albums, artists, genres, folders and years, with fast offline search.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-lyrics",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-lyrics",
+      "title": "Lyrics and tag editor added",
+      "content_text": "Sing along, and fix song details safely.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-everywhere",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-everywhere",
+      "title": "Music controls everywhere added",
+      "content_text": "Control your music from wherever you are.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#live-channels",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#live-channels",
+      "title": "Live channels added",
+      "content_text": "Find something to watch in seconds.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#link-safety",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#link-safety",
+      "title": "Link safety shield added",
+      "content_text": "Safer streaming, with checks that run on your phone.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#folder-library",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#folder-library",
+      "title": "Folder library with thumbnails added",
+      "content_text": "Find a video fast, in any folder, on phone storage or an SD card.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#eye-comfort",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#eye-comfort",
+      "title": "Eye Comfort added",
+      "content_text": "Easier on the eyes for late-night watching. It works by itself.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#edge-glow",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#edge-glow",
+      "title": "Mood-Sync Edge Glow added",
+      "content_text": "A more immersive screen on Android 10 and newer.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#decoding-switch",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#decoding-switch",
+      "title": "Hardware or software decoding added",
+      "content_text": "Smooth playback on strong phones and a safe choice for stubborn files on weak ones.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#child-lock",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#child-lock",
+      "title": "Child lock added",
+      "content_text": "Only you can unlock it, with your PIN or fingerprint.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-tv",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-tv",
+      "title": "Cast to TV added",
+      "content_text": "Watch on the big screen, with a check that warns you before you cast a file the TV cannot play.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-browser",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-browser",
+      "title": "Cast to any browser added",
+      "content_text": "A way to watch on devices that have no cast support.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#battery-friendly",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#battery-friendly",
+      "title": "Battery friendly, works on older phones added",
+      "content_text": "Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#app-lock",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#app-lock",
+      "title": "App Lock added",
+      "content_text": "Nobody else can open your player or your library.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#advanced-video",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#advanced-video",
+      "title": "Advanced Video tools added",
+      "content_text": "Make video look cleaner and richer, with a before and after check and a profile per video.",
+      "date_published": "2026-12-07T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#share-video",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#share-video",
+      "title": "Share a video added",
+      "content_text": "Share in one tap from the library or the player.",
+      "date_published": "2026-12-06T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#dlna-browse",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#dlna-browse",
+      "title": "Browse media servers added",
+      "content_text": "Play your home library without copying files.",
+      "date_published": "2026-12-06T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#secure-vault",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#secure-vault",
+      "title": "Private Vault added",
+      "content_text": "Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key.",
+      "date_published": "2026-11-28T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#owner-info",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#owner-info",
+      "title": "Owner info for a lost phone added",
+      "content_text": "Helps an honest finder return a lost phone.",
+      "date_published": "2026-11-28T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats",
+      "title": "Wide audio format support added",
+      "content_text": "Movies that stay silent in other players play with sound.",
+      "date_published": "2026-11-24T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles",
+      "title": "Subtitles on or off added",
+      "content_text": "Simple, and your choice is remembered.",
+      "date_published": "2026-11-22T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures",
+      "title": "Gesture Studio added",
+      "content_text": "One-handed control built around the way you hold your phone.",
+      "date_published": "2026-11-22T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-loud",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-loud",
+      "title": "Loud and clear sound added",
+      "content_text": "Hear dialogue clearly on a quiet phone speaker or earphones without crackling.",
+      "date_published": "2026-11-22T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design",
+      "title": "No ads, no accounts, no analytics added",
+      "content_text": "Your viewing stays on your phone. Internet is used only for streams and checks you start yourself.",
+      "date_published": "2026-11-20T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages",
+      "title": "96 languages including Urdu and Hindi added",
+      "content_text": "Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline.",
+      "date_published": "2026-11-20T00:00:00+05:00"
+    },
+    {
+      "id": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback",
+      "title": "Automatic playback added",
+      "content_text": "The app picks the best way to play each video and switches quietly if one way fails.",
+      "date_published": "2026-11-20T00:00:00+05:00"
+    }
+  ]
+}

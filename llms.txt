@@ -1,25 +1,100 @@
 # ZEB Player
 
-> ZEB Player is a free, private, offline-first media player for Android. No ads, no accounts, no analytics. Made in Pakistan and currently in active development, not yet released.
+> ZEB Player is a free, private, offline-first video and music player for Android. No ads, no accounts, no analytics. Built independently by Muhammad Jahanzeb (Pakistan). Version 2.5.1, released 7 December 2026. ZEB Player is not on Google Play at this time. It is available as a direct download and is coming to other app stores.
 
-Status: pre-release, in active development. Not yet available in any app store.
+Facts:
 
-Origin: Pakistan
+- Version: 2.5.1
+- Released: 7 December 2026, 15:30 (Pakistan time, UTC+05:00)
+- Last updated: 7 December 2026, 15:30 (Pakistan time, UTC+05:00)
+- Platform: Android 5.0 and newer
+- Price: Free
+- Ads, accounts, analytics: None
+- Languages: 96, including English, Urdu and Hindi
+- Developer: Muhammad Jahanzeb (Pakistan)
+- Package name: com.zeb.player
+- Google Play: Not released at this time
 
-## Features (planned or in development)
+## Main pages
 
-- [Automatic playback](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback) (In development): The app picks the best way to play each video and switches quietly if one way fails.
-- [English, Urdu and Hindi](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages) (In development): Menus in English, Urdu and Hindi, working fully offline.
-- [No ads, no accounts, no analytics](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design) (In development): Your viewing stays on your phone. Internet is used only for streams you start yourself.
-- [Audio Studio](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-studio) (In development): Make dialogue clearer or music richer to suit your headphones or speaker.
-- [Touch gestures](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures) (In development): One-handed control without hunting for buttons.
-- [Subtitles](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles) (In development): Watch foreign films with subtitles you choose.
-- [Wide audio format support](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats) (In development): Movies that stay silent in other players are meant to play with sound.
+- [Home](https://jahanzeb2007-beep.github.io/zeb-player-info/): overview and download
+- [Features](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html): all 43 features, grouped
+- [Screenshots](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots.html): 11 screenshots of the app
+- [Download](https://jahanzeb2007-beep.github.io/zeb-player-info/download.html): direct APK and store availability
+- [Updates](https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html): release notes
+- [FAQ](https://jahanzeb2007-beep.github.io/zeb-player-info/faq.html): common questions
+- [About](https://jahanzeb2007-beep.github.io/zeb-player-info/about.html): the developer
 
-## Pages
+## Features
 
-- [Home](https://jahanzeb2007-beep.github.io/zeb-player-info/): overview
-- [Features](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html): full list
-- [Updates](https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html): changelog
+- [Automatic playback](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-playback): The app picks the best way to play each video and switches quietly if one way fails.
+- [96 languages including Urdu and Hindi](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#languages): Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline.
+- [No ads, no accounts, no analytics](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#private-by-design): Your viewing stays on your phone. Internet is used only for streams and checks you start yourself.
+- [Loud and clear sound](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#auto-loud): Hear dialogue clearly on a quiet phone speaker or earphones without crackling.
+- [Gesture Studio](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#gestures): One-handed control built around the way you hold your phone.
+- [Subtitles on or off](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#subtitles): Simple, and your choice is remembered.
+- [Wide audio format support](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#audio-formats): Movies that stay silent in other players play with sound.
+- [Owner info for a lost phone](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#owner-info): Helps an honest finder return a lost phone.
+- [Private Vault](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#secure-vault): Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key.
+- [Browse media servers](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#dlna-browse): Play your home library without copying files.
+- [Share a video](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#share-video): Share in one tap from the library or the player.
+- [Advanced Video tools](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#advanced-video): Make video look cleaner and richer, with a before and after check and a profile per video.
+- [App Lock](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#app-lock): Nobody else can open your player or your library.
+- [Battery friendly, works on older phones](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#battery-friendly): Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on.
+- [Cast to any browser](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-browser): A way to watch on devices that have no cast support.
+- [Cast to TV](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#cast-tv): Watch on the big screen, with a check that warns you before you cast a file the TV cannot play.
+- [Child lock](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#child-lock): Only you can unlock it, with your PIN or fingerprint.
+- [Hardware or software decoding](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#decoding-switch): Smooth playback on strong phones and a safe choice for stubborn files on weak ones.
+- [Mood-Sync Edge Glow](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#edge-glow): A more immersive screen on Android 10 and newer.
+- [Eye Comfort](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#eye-comfort): Easier on the eyes for late-night watching. It works by itself.
+- [Folder library with thumbnails](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#folder-library): Find a video fast, in any folder, on phone storage or an SD card.
+- [Link safety shield](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#link-safety): Safer streaming, with checks that run on your phone.
+- [Live channels](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#live-channels): Find something to watch in seconds.
+- [Music controls everywhere](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-everywhere): Control your music from wherever you are.
+- [Lyrics and tag editor](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-lyrics): Sing along, and fix song details safely.
+- [ZEB Music player](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-player): Browse by songs, albums, artists, genres, folders and years, with fast offline search.
+- [Queues and playlists](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-queues): Control exactly what plays next.
+- [Equalizer and sound tools](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-sound): Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device.
+- [Sleep timer and bookmarks](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#music-timer): Fall asleep to music, and mark the moments you want to return to.
+- [Noise-Adaptive Audio](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#noise-adaptive): Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded.
+- [Picture-in-picture and background play](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#pip-background): Multitask without stopping the video, with controls in the notification.
+- [Playlists, bookmarks and favorites](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#playlists-favorites): Your own way to organise what you watch.
+- [Replay-Loop Learning](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#replay-learning): Jump back to your favourite moments in one tap.
+- [Resume and Continue watching](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#resume-continue): Pick up exactly where you left off, on any video.
+- [Smart screen and rotation](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#rotation-screen): No accidental flips while lying down, and a bigger picture when you want it.
+- [Self-recovering playback](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#self-recovery): Fewer stuck screens, and the app remembers what worked for each video.
+- [Sleep-Smart Playback](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#sleep-smart): Never lose your place in a film. Off by default, and nothing is recorded.
+- [Built-in update check](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#software-update): Stay current without a store. You can switch the check off.
+- [Watch statistics](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#statistics): Understand your viewing, all on your phone.
+- [Stream any link](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#stream-links): The type of link is recognised as you paste it, and saved links keep a name and a picture.
+- [Themes and quick first-run setup](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#themes-setup): Ready in a minute, and comfortable day or night.
+- [Plays almost any video](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#wide-formats): Fewer "format not supported" messages, even for old downloads and camera clips.
+- [ZEB Share](https://jahanzeb2007-beep.github.io/zeb-player-info/features.html#zeb-share): Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts.
+
+## Screenshots
+
+- [Library](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/01-library.jpg): Your videos and folders in one clean library
+- [Stream and network](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/02-stream-network.jpg): Play web links and browse devices on your network
+- [Music player](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/03-music.jpg): Play songs with queues, sound controls and lyrics
+- [Settings](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/04-settings.jpg): Playback, theme, language and privacy options in one place
+- [Advanced video tools](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/05-advanced-video.jpg): Fine tune picture, audio and playback for each video
+- [ZEB Share send](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/06-zeb-share-send.jpg): Send files to a nearby phone without internet
+- [ZEB Share receive](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/07-zeb-share-receive.jpg): Receive files from a nearby phone
+- [Private Vault](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/08-security-vault.jpg): Hide videos in a locked vault
+- [About](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/09-about.jpg): App details, owner information and privacy promise
+- [Software update](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/10-software-update.jpg): Check for a new version and update inside the app
+- [Software update, help closed](https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/11-software-update-help-closed.jpg): The update screen with the help section closed
+
+## Policies
+
+- [Privacy Policy](https://jahanzeb2007-beep.github.io/zeb-player-info/privacy.html)
+- [Terms of use](https://jahanzeb2007-beep.github.io/zeb-player-info/terms.html)
+- [Open-source licences](https://jahanzeb2007-beep.github.io/zeb-player-info/licenses.html)
+
+## Optional
+
+- [Full text for AI](https://jahanzeb2007-beep.github.io/zeb-player-info/llms-full.txt): every page in one Markdown file
 - [Structured data](https://jahanzeb2007-beep.github.io/zeb-player-info/schema.json): schema.org JSON-LD
+- [App data](https://jahanzeb2007-beep.github.io/zeb-player-info/app.json): machine-readable app, author and store data
 - [Feed](https://jahanzeb2007-beep.github.io/zeb-player-info/feed.xml): Atom feed of updates
+- [Urdu](https://jahanzeb2007-beep.github.io/zeb-player-info/ur.html) and [Hindi](https://jahanzeb2007-beep.github.io/zeb-player-info/hi.html) pages

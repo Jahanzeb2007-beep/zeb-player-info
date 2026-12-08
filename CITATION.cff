@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you mention this software, please cite it like this.
+title: "ZEB Player"
+type: software
+authors:
+  - given-names: "Muhammad"
+    family-names: "Jahanzeb"
+    website: "https://github.com/Jahanzeb2007-beep"
+version: "2.5.1"
+date-released: 2026-12-07
+url: "https://jahanzeb2007-beep.github.io/zeb-player-info/"
+abstract: "ZEB Player is a free, private, offline-first media player and music player for Android. No ads, no accounts, no analytics. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs and speaks 96 languages including English, Urdu and Hindi. Independently built by Muhammad Jahanzeb in Pakistan."
+keywords:
+  - "video player"
+  - "music player"
+  - "android media player"
+  - "offline player"
+  - "private vault"
+  - "chromecast"
+  - "dlna"
+  - "urdu video player"
+  - "hindi video player"
+  - "no ads video player"
+  - "mkv player"
+  - "dts ac3 player"
+  - "iptv m3u player"
+  - "phone to phone file share"
+license: LicenseRef-Proprietary-Free-To-Use

@@ -1,0 +1,271 @@
+{
+  "registry_hash": "472464c7ef2836685f556e0bca9c7daecb5a316cd1585440bb08e0c86417c8c6",
+  "last_modified": "2026-12-07T15:30:00+05:00",
+  "app": {
+    "name": "ZEB Player",
+    "tagline": "Play everything. Privately.",
+    "description": "ZEB Player is a free, private, offline-first media player and music player for Android. No ads, no accounts, no analytics. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs and speaks 96 languages including English, Urdu and Hindi. Independently built by Muhammad Jahanzeb in Pakistan.",
+    "release_notes": "Version 2.5.1 is released (7 December 2026) as a free direct download. It is not on Google Play at this time. It is coming to other app stores.",
+    "status": "available",
+    "version": "2.5.1",
+    "release_date": "2026-12-07",
+    "released_at": "2026-12-07T15:30:00+05:00",
+    "last_updated": "2026-12-07T15:30:00+05:00",
+    "android_package": "com.zeb.player",
+    "min_android": "5.0",
+    "country": "Pakistan",
+    "license": "Free to use, proprietary (closed source)",
+    "price": "0",
+    "currency": "USD",
+    "keywords": [
+      "video player",
+      "music player",
+      "android media player",
+      "offline player",
+      "private vault",
+      "chromecast",
+      "dlna",
+      "urdu video player",
+      "hindi video player",
+      "no ads video player",
+      "mkv player",
+      "dts ac3 player",
+      "iptv m3u player",
+      "phone to phone file share"
+    ]
+  },
+  "author": {
+    "name": "Muhammad Jahanzeb",
+    "role": "Independent developer and creator",
+    "country": "Pakistan",
+    "github": "https://github.com/Jahanzeb2007-beep",
+    "statement": "ZEB Player was designed, built and is maintained independently by Muhammad Jahanzeb, one developer in Pakistan, with no company, no investors and no advertising."
+  },
+  "distribution": {
+    "direct_apk_url": "https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest/download/zeb-player.apk",
+    "releases_url": "https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest",
+    "google_play": {
+      "status": "not_released",
+      "note": "ZEB Player is not on Google Play at this time."
+    },
+    "stores": [
+      {
+        "id": "github",
+        "name": "GitHub Releases (direct APK)",
+        "status": "live",
+        "url": "https://github.com/Jahanzeb2007-beep/zeb-player-info/releases/latest",
+        "home": "https://github.com/Jahanzeb2007-beep/zeb-player-info"
+      },
+      {
+        "id": "amazon",
+        "name": "Amazon Appstore (Fire tablets and Fire TV)",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.amazon.com/appstore"
+      },
+      {
+        "id": "huawei",
+        "name": "Huawei AppGallery",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://appgallery.huawei.com/"
+      },
+      {
+        "id": "samsung",
+        "name": "Samsung Galaxy Store",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.samsung.com/apps/galaxy-store/"
+      },
+      {
+        "id": "xiaomi",
+        "name": "Xiaomi GetApps",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://global.app.mi.com/"
+      },
+      {
+        "id": "oppo",
+        "name": "OPPO App Market",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.oppo.com/"
+      },
+      {
+        "id": "vivo",
+        "name": "vivo App Store",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.vivo.com/"
+      },
+      {
+        "id": "honor",
+        "name": "HONOR App Market",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.honor.com/"
+      },
+      {
+        "id": "transsion",
+        "name": "Palm Store (Tecno, Infinix, itel)",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.transsion.com/"
+      },
+      {
+        "id": "aptoide",
+        "name": "Aptoide",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.aptoide.com/"
+      },
+      {
+        "id": "apkpure",
+        "name": "APKPure",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://apkpure.com/"
+      },
+      {
+        "id": "uptodown",
+        "name": "Uptodown",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://en.uptodown.com/"
+      },
+      {
+        "id": "softonic",
+        "name": "Softonic",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://en.softonic.com/"
+      },
+      {
+        "id": "malavida",
+        "name": "Malavida",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.malavida.com/en/"
+      },
+      {
+        "id": "softpedia",
+        "name": "Softpedia",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://www.softpedia.com/"
+      },
+      {
+        "id": "slideme",
+        "name": "SlideME",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://slideme.org/"
+      },
+      {
+        "id": "itch",
+        "name": "itch.io",
+        "status": "coming_soon",
+        "url": "",
+        "home": "https://itch.io/"
+      }
+    ]
+  },
+  "site": "https://jahanzeb2007-beep.github.io/zeb-player-info/",
+  "screenshots": [
+    {
+      "id": "library",
+      "title": "Library",
+      "caption": "Your videos and folders in one clean library",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/01-library.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/01-library.jpg"
+    },
+    {
+      "id": "stream-network",
+      "title": "Stream and network",
+      "caption": "Play web links and browse devices on your network",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/02-stream-network.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/02-stream-network.jpg"
+    },
+    {
+      "id": "music",
+      "title": "Music player",
+      "caption": "Play songs with queues, sound controls and lyrics",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/03-music.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/03-music.jpg"
+    },
+    {
+      "id": "settings",
+      "title": "Settings",
+      "caption": "Playback, theme, language and privacy options in one place",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/04-settings.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/04-settings.jpg"
+    },
+    {
+      "id": "advanced-video",
+      "title": "Advanced video tools",
+      "caption": "Fine tune picture, audio and playback for each video",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/05-advanced-video.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/05-advanced-video.jpg"
+    },
+    {
+      "id": "zeb-share-send",
+      "title": "ZEB Share send",
+      "caption": "Send files to a nearby phone without internet",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/06-zeb-share-send.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/06-zeb-share-send.jpg"
+    },
+    {
+      "id": "zeb-share-receive",
+      "title": "ZEB Share receive",
+      "caption": "Receive files from a nearby phone",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/07-zeb-share-receive.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/07-zeb-share-receive.jpg"
+    },
+    {
+      "id": "security-vault",
+      "title": "Private Vault",
+      "caption": "Hide videos in a locked vault",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/08-security-vault.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/08-security-vault.jpg"
+    },
+    {
+      "id": "about",
+      "title": "About",
+      "caption": "App details, owner information and privacy promise",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/09-about.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/09-about.jpg"
+    },
+    {
+      "id": "software-update",
+      "title": "Software update",
+      "caption": "Check for a new version and update inside the app",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/10-software-update.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/10-software-update.jpg"
+    },
+    {
+      "id": "software-update-help-closed",
+      "title": "Software update, help closed",
+      "caption": "The update screen with the help section closed",
+      "url": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/11-software-update-help-closed.jpg",
+      "thumbnail": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots/thumb/11-software-update-help-closed.jpg"
+    }
+  ],
+  "pages": {
+    "index.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/index.html",
+    "features.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/features.html",
+    "download.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/download.html",
+    "updates.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/updates.html",
+    "about.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/about.html",
+    "faq.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/faq.html",
+    "licenses.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/licenses.html",
+    "privacy.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/privacy.html",
+    "privacy-ur.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/privacy-ur.html",
+    "privacy-hi.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/privacy-hi.html",
+    "terms.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/terms.html",
+    "terms-ur.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/terms-ur.html",
+    "terms-hi.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/terms-hi.html",
+    "ur.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/ur.html",
+    "hi.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/hi.html",
+    "screenshots.html": "https://jahanzeb2007-beep.github.io/zeb-player-info/screenshots.html"
+  }
+}

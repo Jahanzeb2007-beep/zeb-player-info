@@ -1,0 +1,4 @@
+Contact: https://github.com/Jahanzeb2007-beep
+Expires: 2027-12-07T10:30:00Z
+Preferred-Languages: en, ur, hi
+Canonical: https://jahanzeb2007-beep.github.io/zeb-player-info/.well-known/security.txt

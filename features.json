@@ -1,71 +1,426 @@
 {
-  "registry_hash": "540403f8fb572588fce5c53a88aeca972d8a1c0282536a05371bb4e322db2f93",
-  "last_modified": "2026-12-02T04:27:54+00:00",
+  "registry_hash": "472464c7ef2836685f556e0bca9c7daecb5a316cd1585440bb08e0c86417c8c6",
+  "last_modified": "2026-12-07T15:30:00+05:00",
   "app": {
     "name": "ZEB Player",
     "tagline": "Play everything. Privately.",
-    "description": "ZEB Player is a free, private, offline-first media player for Android. No ads, no accounts, no analytics. Made in Pakistan and currently in active development, not yet released.",
-    "release_notes": "In active development. Not yet released on any app store.",
+    "description": "ZEB Player is a free, private, offline-first media player and music player for Android. No ads, no accounts, no analytics. It plays almost any video, keeps private videos in a PIN-protected Vault, streams links, casts to TVs and speaks 96 languages including English, Urdu and Hindi. Independently built by Muhammad Jahanzeb in Pakistan.",
+    "release_notes": "Version 2.5.1 is released (7 December 2026) as a free direct download. It is not on Google Play at this time. It is coming to other app stores.",
+    "status": "available",
+    "version": "2.5.1",
+    "release_date": "2026-12-07",
+    "released_at": "2026-12-07T15:30:00+05:00",
+    "last_updated": "2026-12-07T15:30:00+05:00",
     "android_package": "com.zeb.player",
+    "min_android": "5.0",
     "country": "Pakistan",
-    "publisher_name": ""
+    "license": "Free to use, proprietary (closed source)",
+    "price": "0",
+    "currency": "USD",
+    "keywords": [
+      "video player",
+      "music player",
+      "android media player",
+      "offline player",
+      "private vault",
+      "chromecast",
+      "dlna",
+      "urdu video player",
+      "hindi video player",
+      "no ads video player",
+      "mkv player",
+      "dts ac3 player",
+      "iptv m3u player",
+      "phone to phone file share"
+    ]
   },
   "features": [
     {
       "id": "auto-playback",
       "name": "Automatic playback",
+      "category": "Playback",
       "summary": "Every video plays without you choosing anything technical.",
       "benefit": "The app picks the best way to play each video and switches quietly if one way fails.",
-      "status": "in_development",
+      "status": "available",
       "added": "2026-11-20"
     },
     {
       "id": "languages",
-      "name": "English, Urdu and Hindi",
-      "summary": "The app speaks your language.",
-      "benefit": "Menus in English, Urdu and Hindi, working fully offline.",
-      "status": "in_development",
+      "name": "96 languages including Urdu and Hindi",
+      "category": "Everyday",
+      "summary": "The app speaks your language, with right-to-left layouts where needed.",
+      "benefit": "Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline.",
+      "status": "available",
       "added": "2026-11-20"
     },
     {
       "id": "private-by-design",
       "name": "No ads, no accounts, no analytics",
+      "category": "Privacy and security",
       "summary": "A player that does not track you.",
-      "benefit": "Your viewing stays on your phone. Internet is used only for streams you start yourself.",
-      "status": "in_development",
+      "benefit": "Your viewing stays on your phone. Internet is used only for streams and checks you start yourself.",
+      "status": "available",
       "added": "2026-11-20"
     },
     {
-      "id": "audio-studio",
-      "name": "Audio Studio",
-      "summary": "Sound effects and tuning for your videos and music.",
-      "benefit": "Make dialogue clearer or music richer to suit your headphones or speaker.",
-      "status": "in_development",
+      "id": "auto-loud",
+      "name": "Loud and clear sound",
+      "category": "Sound",
+      "summary": "Auto Loud lifts quiet films while a limiter keeps the sound clean.",
+      "benefit": "Hear dialogue clearly on a quiet phone speaker or earphones without crackling.",
+      "status": "available",
       "added": "2026-11-22"
     },
     {
       "id": "gestures",
-      "name": "Touch gestures",
-      "summary": "Control playback with simple swipes and taps.",
-      "benefit": "One-handed control without hunting for buttons.",
-      "status": "in_development",
+      "name": "Gesture Studio",
+      "category": "Controls",
+      "summary": "Choose what each swipe and double tap does, plus pinch to zoom and two-finger speed.",
+      "benefit": "One-handed control built around the way you hold your phone.",
+      "status": "available",
       "added": "2026-11-22"
     },
     {
       "id": "subtitles",
-      "name": "Subtitles",
-      "summary": "Load and show subtitle files while you watch.",
-      "benefit": "Watch foreign films with subtitles you choose.",
-      "status": "in_development",
+      "name": "Subtitles on or off",
+      "category": "Controls",
+      "summary": "Show or hide the subtitle tracks inside your videos with one button.",
+      "benefit": "Simple, and your choice is remembered.",
+      "status": "available",
       "added": "2026-11-22"
     },
     {
       "id": "audio-formats",
       "name": "Wide audio format support",
+      "category": "Playback",
       "summary": "Films with DTS, AC3, E-AC3 and TrueHD sound.",
-      "benefit": "Movies that stay silent in other players are meant to play with sound.",
-      "status": "in_development",
+      "benefit": "Movies that stay silent in other players play with sound.",
+      "status": "available",
       "added": "2026-11-24"
+    },
+    {
+      "id": "owner-info",
+      "name": "Owner info for a lost phone",
+      "category": "Privacy and security",
+      "summary": "A protected screen with the owner's contact details.",
+      "benefit": "Helps an honest finder return a lost phone.",
+      "status": "available",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "secure-vault",
+      "name": "Private Vault",
+      "category": "Privacy and security",
+      "summary": "Hide private videos behind a PIN or fingerprint.",
+      "benefit": "Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key.",
+      "status": "available",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "dlna-browse",
+      "name": "Browse media servers",
+      "category": "Streaming",
+      "summary": "Browse DLNA and UPnP servers on your Wi-Fi, such as a PC or a NAS.",
+      "benefit": "Play your home library without copying files.",
+      "status": "available",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "share-video",
+      "name": "Share a video",
+      "category": "Library",
+      "summary": "Send a video to another app with the Android share sheet.",
+      "benefit": "Share in one tap from the library or the player.",
+      "status": "available",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "advanced-video",
+      "name": "Advanced Video tools",
+      "category": "Picture",
+      "summary": "Smart Sharpen, Video Enhance, Denoise, Debanding, and Gamma and Colour Temperature.",
+      "benefit": "Make video look cleaner and richer, with a before and after check and a profile per video.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "app-lock",
+      "name": "App Lock",
+      "category": "Privacy and security",
+      "summary": "Lock the whole app with your PIN or fingerprint.",
+      "benefit": "Nobody else can open your player or your library.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "battery-friendly",
+      "name": "Battery friendly, works on older phones",
+      "category": "Everyday",
+      "summary": "Adapts to the phone's memory, battery and heat, and has a step-by-step battery guide for your phone brand.",
+      "benefit": "Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "cast-browser",
+      "name": "Cast to any browser",
+      "category": "Casting",
+      "summary": "Open your video in a web browser on another screen over your Wi-Fi.",
+      "benefit": "A way to watch on devices that have no cast support.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "cast-tv",
+      "name": "Cast to TV",
+      "category": "Casting",
+      "summary": "Cast to Chromecast, DLNA and UPnP TVs, Roku and Kodi.",
+      "benefit": "Watch on the big screen, with a check that warns you before you cast a file the TV cannot play.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "child-lock",
+      "name": "Child lock",
+      "category": "Controls",
+      "summary": "Lock the touch screen while a child watches.",
+      "benefit": "Only you can unlock it, with your PIN or fingerprint.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "decoding-switch",
+      "name": "Hardware or software decoding",
+      "category": "Playback",
+      "summary": "One simple Auto, Hardware or Software button.",
+      "benefit": "Smooth playback on strong phones and a safe choice for stubborn files on weak ones.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "edge-glow",
+      "name": "Mood-Sync Edge Glow",
+      "category": "Smart features",
+      "summary": "A soft glow around the picture that matches the colours of the scene.",
+      "benefit": "A more immersive screen on Android 10 and newer.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "eye-comfort",
+      "name": "Eye Comfort",
+      "category": "Sound",
+      "summary": "The screen gets a warmer tint in the evening and at night, following the room light.",
+      "benefit": "Easier on the eyes for late-night watching. It works by itself.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "folder-library",
+      "name": "Folder library with thumbnails",
+      "category": "Library",
+      "summary": "Your videos in colourful folder cards with pictures, length and quality badges.",
+      "benefit": "Find a video fast, in any folder, on phone storage or an SD card.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "link-safety",
+      "name": "Link safety shield",
+      "category": "Streaming",
+      "summary": "Dangerous or disguised web addresses are refused before they open.",
+      "benefit": "Safer streaming, with checks that run on your phone.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "live-channels",
+      "name": "Live channels",
+      "category": "Streaming",
+      "summary": "A list of channels that are live right now, with search, filters and favorites.",
+      "benefit": "Find something to watch in seconds.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-everywhere",
+      "name": "Music controls everywhere",
+      "category": "Music",
+      "summary": "Lock-screen controls, notification, home-screen widgets, headset buttons, car mode and Android Auto.",
+      "benefit": "Control your music from wherever you are.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-lyrics",
+      "name": "Lyrics and tag editor",
+      "category": "Music",
+      "summary": "Synced lyrics that follow the song, a lyrics editor and a tag editor with undo.",
+      "benefit": "Sing along, and fix song details safely.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-player",
+      "name": "ZEB Music player",
+      "category": "Music",
+      "summary": "A full offline music player for MP3, M4A, AAC, FLAC, Opus, OGG, WAV and more.",
+      "benefit": "Browse by songs, albums, artists, genres, folders and years, with fast offline search.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-queues",
+      "name": "Queues and playlists",
+      "category": "Music",
+      "summary": "Up to 20 named queues, playlists, smart playlists, play next and stop after this song.",
+      "benefit": "Control exactly what plays next.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-sound",
+      "name": "Equalizer and sound tools",
+      "category": "Music",
+      "summary": "Equalizer with presets, bass, virtualizer, crossfade, gapless play and speed control.",
+      "benefit": "Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "music-timer",
+      "name": "Sleep timer and bookmarks",
+      "category": "Music",
+      "summary": "A sleep timer with a gentle fade-out, and bookmarks with notes inside songs.",
+      "benefit": "Fall asleep to music, and mark the moments you want to return to.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "noise-adaptive",
+      "name": "Noise-Adaptive Audio",
+      "category": "Smart features",
+      "summary": "Raises the volume a little when the room gets noisy.",
+      "benefit": "Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "pip-background",
+      "name": "Picture-in-picture and background play",
+      "category": "Playback",
+      "summary": "Keep watching in a small window, or listen with the screen off.",
+      "benefit": "Multitask without stopping the video, with controls in the notification.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "playlists-favorites",
+      "name": "Playlists, bookmarks and favorites",
+      "category": "Library",
+      "summary": "Playlists, bookmarks, favorites, continue watching, watched and history.",
+      "benefit": "Your own way to organise what you watch.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "replay-learning",
+      "name": "Replay-Loop Learning",
+      "category": "Smart features",
+      "summary": "Finds the scenes you keep rewinding to and lists them as My Replayed Scenes.",
+      "benefit": "Jump back to your favourite moments in one tap.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "resume-continue",
+      "name": "Resume and Continue watching",
+      "category": "Playback",
+      "summary": "Every video remembers where you stopped.",
+      "benefit": "Pick up exactly where you left off, on any video.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "rotation-screen",
+      "name": "Smart screen and rotation",
+      "category": "Controls",
+      "summary": "One tap to enlarge the picture, and rotation that follows clear rules.",
+      "benefit": "No accidental flips while lying down, and a bigger picture when you want it.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "self-recovery",
+      "name": "Self-recovering playback",
+      "category": "Playback",
+      "summary": "If a video freezes or an engine fails, the app tries the next way by itself.",
+      "benefit": "Fewer stuck screens, and the app remembers what worked for each video.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "sleep-smart",
+      "name": "Sleep-Smart Playback",
+      "category": "Smart features",
+      "summary": "Notices when you may have fallen asleep and asks before pausing.",
+      "benefit": "Never lose your place in a film. Off by default, and nothing is recorded.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "software-update",
+      "name": "Built-in update check",
+      "category": "Everyday",
+      "summary": "The app can tell you when a new version is ready and install it for you.",
+      "benefit": "Stay current without a store. You can switch the check off.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "statistics",
+      "name": "Watch statistics",
+      "category": "Library",
+      "summary": "See how much you watched per day, week and month.",
+      "benefit": "Understand your viewing, all on your phone.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "stream-links",
+      "name": "Stream any link",
+      "category": "Streaming",
+      "summary": "Paste a YouTube, HLS, DASH, MP4, RTSP, RTMP, UDP, SRT or M3U link and watch.",
+      "benefit": "The type of link is recognised as you paste it, and saved links keep a name and a picture.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "themes-setup",
+      "name": "Themes and quick first-run setup",
+      "category": "Everyday",
+      "summary": "Light, dark and system themes, and a short guided first start.",
+      "benefit": "Ready in a minute, and comfortable day or night.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "wide-formats",
+      "name": "Plays almost any video",
+      "category": "Playback",
+      "summary": "Modern and older video files, including MKV, MP4, AVI, FLV, MPEG, TS and 3GP.",
+      "benefit": "Fewer \"format not supported\" messages, even for old downloads and camera clips.",
+      "status": "available",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "zeb-share",
+      "name": "ZEB Share",
+      "category": "Sharing",
+      "summary": "Send videos, music and photos to another phone with no internet and no server.",
+      "benefit": "Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts.",
+      "status": "available",
+      "added": "2026-12-07"
     }
   ],
   "triplets": [
@@ -77,12 +432,122 @@
     {
       "subject": "ZEB Player",
       "predicate": "hasStatus",
-      "object": "Pre-release, in active development"
+      "object": "Released"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "version",
+      "object": "2.5.1"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "releasedOn",
+      "object": "2026-12-07"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "createdBy",
+      "object": "Muhammad Jahanzeb"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "price",
+      "object": "Free"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "availableOnGooglePlay",
+      "object": "No, not at this time"
     },
     {
       "subject": "ZEB Player",
       "predicate": "originCountry",
       "object": "Pakistan"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "availableFrom",
+      "object": "GitHub Releases (direct APK)"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Amazon Appstore (Fire tablets and Fire TV)"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Huawei AppGallery"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Samsung Galaxy Store"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Xiaomi GetApps"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "OPPO App Market"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "vivo App Store"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "HONOR App Market"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Palm Store (Tecno, Infinix, itel)"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Aptoide"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "APKPure"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Uptodown"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Softonic"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Malavida"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "Softpedia"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "SlideME"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "comingTo",
+      "object": "itch.io"
     },
     {
       "subject": "ZEB Player",
@@ -97,22 +562,22 @@
     {
       "subject": "Automatic playback",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
       "predicate": "provides",
-      "object": "English, Urdu and Hindi"
+      "object": "96 languages including Urdu and Hindi"
     },
     {
-      "subject": "English, Urdu and Hindi",
+      "subject": "96 languages including Urdu and Hindi",
       "predicate": "delivers",
-      "object": "Menus in English, Urdu and Hindi, working fully offline."
+      "object": "Menus in 96 languages, with complete English, Urdu and Hindi text, all working offline."
     },
     {
-      "subject": "English, Urdu and Hindi",
+      "subject": "96 languages including Urdu and Hindi",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
@@ -122,57 +587,57 @@
     {
       "subject": "No ads, no accounts, no analytics",
       "predicate": "delivers",
-      "object": "Your viewing stays on your phone. Internet is used only for streams you start yourself."
+      "object": "Your viewing stays on your phone. Internet is used only for streams and checks you start yourself."
     },
     {
       "subject": "No ads, no accounts, no analytics",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
       "predicate": "provides",
-      "object": "Audio Studio"
+      "object": "Loud and clear sound"
     },
     {
-      "subject": "Audio Studio",
+      "subject": "Loud and clear sound",
       "predicate": "delivers",
-      "object": "Make dialogue clearer or music richer to suit your headphones or speaker."
+      "object": "Hear dialogue clearly on a quiet phone speaker or earphones without crackling."
     },
     {
-      "subject": "Audio Studio",
+      "subject": "Loud and clear sound",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
       "predicate": "provides",
-      "object": "Touch gestures"
+      "object": "Gesture Studio"
     },
     {
-      "subject": "Touch gestures",
+      "subject": "Gesture Studio",
       "predicate": "delivers",
-      "object": "One-handed control without hunting for buttons."
+      "object": "One-handed control built around the way you hold your phone."
     },
     {
-      "subject": "Touch gestures",
+      "subject": "Gesture Studio",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
       "predicate": "provides",
-      "object": "Subtitles"
+      "object": "Subtitles on or off"
     },
     {
-      "subject": "Subtitles",
+      "subject": "Subtitles on or off",
       "predicate": "delivers",
-      "object": "Watch foreign films with subtitles you choose."
+      "object": "Simple, and your choice is remembered."
     },
     {
-      "subject": "Subtitles",
+      "subject": "Subtitles on or off",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
     },
     {
       "subject": "ZEB Player",
@@ -182,12 +647,552 @@
     {
       "subject": "Wide audio format support",
       "predicate": "delivers",
-      "object": "Movies that stay silent in other players are meant to play with sound."
+      "object": "Movies that stay silent in other players play with sound."
     },
     {
       "subject": "Wide audio format support",
       "predicate": "hasStatus",
-      "object": "In development"
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Owner info for a lost phone"
+    },
+    {
+      "subject": "Owner info for a lost phone",
+      "predicate": "delivers",
+      "object": "Helps an honest finder return a lost phone."
+    },
+    {
+      "subject": "Owner info for a lost phone",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Private Vault"
+    },
+    {
+      "subject": "Private Vault",
+      "predicate": "delivers",
+      "object": "Hidden videos are encrypted on your phone, and you can keep an encrypted backup with a Recovery Key."
+    },
+    {
+      "subject": "Private Vault",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Browse media servers"
+    },
+    {
+      "subject": "Browse media servers",
+      "predicate": "delivers",
+      "object": "Play your home library without copying files."
+    },
+    {
+      "subject": "Browse media servers",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Share a video"
+    },
+    {
+      "subject": "Share a video",
+      "predicate": "delivers",
+      "object": "Share in one tap from the library or the player."
+    },
+    {
+      "subject": "Share a video",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Advanced Video tools"
+    },
+    {
+      "subject": "Advanced Video tools",
+      "predicate": "delivers",
+      "object": "Make video look cleaner and richer, with a before and after check and a profile per video."
+    },
+    {
+      "subject": "Advanced Video tools",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "App Lock"
+    },
+    {
+      "subject": "App Lock",
+      "predicate": "delivers",
+      "object": "Nobody else can open your player or your library."
+    },
+    {
+      "subject": "App Lock",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Battery friendly, works on older phones"
+    },
+    {
+      "subject": "Battery friendly, works on older phones",
+      "predicate": "delivers",
+      "object": "Runs on Android 5.0 and newer. Every feature keeps working when Battery Saver is on."
+    },
+    {
+      "subject": "Battery friendly, works on older phones",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Cast to any browser"
+    },
+    {
+      "subject": "Cast to any browser",
+      "predicate": "delivers",
+      "object": "A way to watch on devices that have no cast support."
+    },
+    {
+      "subject": "Cast to any browser",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Cast to TV"
+    },
+    {
+      "subject": "Cast to TV",
+      "predicate": "delivers",
+      "object": "Watch on the big screen, with a check that warns you before you cast a file the TV cannot play."
+    },
+    {
+      "subject": "Cast to TV",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Child lock"
+    },
+    {
+      "subject": "Child lock",
+      "predicate": "delivers",
+      "object": "Only you can unlock it, with your PIN or fingerprint."
+    },
+    {
+      "subject": "Child lock",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Hardware or software decoding"
+    },
+    {
+      "subject": "Hardware or software decoding",
+      "predicate": "delivers",
+      "object": "Smooth playback on strong phones and a safe choice for stubborn files on weak ones."
+    },
+    {
+      "subject": "Hardware or software decoding",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Mood-Sync Edge Glow"
+    },
+    {
+      "subject": "Mood-Sync Edge Glow",
+      "predicate": "delivers",
+      "object": "A more immersive screen on Android 10 and newer."
+    },
+    {
+      "subject": "Mood-Sync Edge Glow",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Eye Comfort"
+    },
+    {
+      "subject": "Eye Comfort",
+      "predicate": "delivers",
+      "object": "Easier on the eyes for late-night watching. It works by itself."
+    },
+    {
+      "subject": "Eye Comfort",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Folder library with thumbnails"
+    },
+    {
+      "subject": "Folder library with thumbnails",
+      "predicate": "delivers",
+      "object": "Find a video fast, in any folder, on phone storage or an SD card."
+    },
+    {
+      "subject": "Folder library with thumbnails",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Link safety shield"
+    },
+    {
+      "subject": "Link safety shield",
+      "predicate": "delivers",
+      "object": "Safer streaming, with checks that run on your phone."
+    },
+    {
+      "subject": "Link safety shield",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Live channels"
+    },
+    {
+      "subject": "Live channels",
+      "predicate": "delivers",
+      "object": "Find something to watch in seconds."
+    },
+    {
+      "subject": "Live channels",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Music controls everywhere"
+    },
+    {
+      "subject": "Music controls everywhere",
+      "predicate": "delivers",
+      "object": "Control your music from wherever you are."
+    },
+    {
+      "subject": "Music controls everywhere",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Lyrics and tag editor"
+    },
+    {
+      "subject": "Lyrics and tag editor",
+      "predicate": "delivers",
+      "object": "Sing along, and fix song details safely."
+    },
+    {
+      "subject": "Lyrics and tag editor",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "ZEB Music player"
+    },
+    {
+      "subject": "ZEB Music player",
+      "predicate": "delivers",
+      "object": "Browse by songs, albums, artists, genres, folders and years, with fast offline search."
+    },
+    {
+      "subject": "ZEB Music player",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Queues and playlists"
+    },
+    {
+      "subject": "Queues and playlists",
+      "predicate": "delivers",
+      "object": "Control exactly what plays next."
+    },
+    {
+      "subject": "Queues and playlists",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Equalizer and sound tools"
+    },
+    {
+      "subject": "Equalizer and sound tools",
+      "predicate": "delivers",
+      "object": "Tune the sound to your headphones or speaker. Profiles can follow your Bluetooth device."
+    },
+    {
+      "subject": "Equalizer and sound tools",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Sleep timer and bookmarks"
+    },
+    {
+      "subject": "Sleep timer and bookmarks",
+      "predicate": "delivers",
+      "object": "Fall asleep to music, and mark the moments you want to return to."
+    },
+    {
+      "subject": "Sleep timer and bookmarks",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Noise-Adaptive Audio"
+    },
+    {
+      "subject": "Noise-Adaptive Audio",
+      "predicate": "delivers",
+      "object": "Keep hearing the dialogue on a bus or in a busy room. Off by default, and nothing is recorded."
+    },
+    {
+      "subject": "Noise-Adaptive Audio",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Picture-in-picture and background play"
+    },
+    {
+      "subject": "Picture-in-picture and background play",
+      "predicate": "delivers",
+      "object": "Multitask without stopping the video, with controls in the notification."
+    },
+    {
+      "subject": "Picture-in-picture and background play",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Playlists, bookmarks and favorites"
+    },
+    {
+      "subject": "Playlists, bookmarks and favorites",
+      "predicate": "delivers",
+      "object": "Your own way to organise what you watch."
+    },
+    {
+      "subject": "Playlists, bookmarks and favorites",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Replay-Loop Learning"
+    },
+    {
+      "subject": "Replay-Loop Learning",
+      "predicate": "delivers",
+      "object": "Jump back to your favourite moments in one tap."
+    },
+    {
+      "subject": "Replay-Loop Learning",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Resume and Continue watching"
+    },
+    {
+      "subject": "Resume and Continue watching",
+      "predicate": "delivers",
+      "object": "Pick up exactly where you left off, on any video."
+    },
+    {
+      "subject": "Resume and Continue watching",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Smart screen and rotation"
+    },
+    {
+      "subject": "Smart screen and rotation",
+      "predicate": "delivers",
+      "object": "No accidental flips while lying down, and a bigger picture when you want it."
+    },
+    {
+      "subject": "Smart screen and rotation",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Self-recovering playback"
+    },
+    {
+      "subject": "Self-recovering playback",
+      "predicate": "delivers",
+      "object": "Fewer stuck screens, and the app remembers what worked for each video."
+    },
+    {
+      "subject": "Self-recovering playback",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Sleep-Smart Playback"
+    },
+    {
+      "subject": "Sleep-Smart Playback",
+      "predicate": "delivers",
+      "object": "Never lose your place in a film. Off by default, and nothing is recorded."
+    },
+    {
+      "subject": "Sleep-Smart Playback",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Built-in update check"
+    },
+    {
+      "subject": "Built-in update check",
+      "predicate": "delivers",
+      "object": "Stay current without a store. You can switch the check off."
+    },
+    {
+      "subject": "Built-in update check",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Watch statistics"
+    },
+    {
+      "subject": "Watch statistics",
+      "predicate": "delivers",
+      "object": "Understand your viewing, all on your phone."
+    },
+    {
+      "subject": "Watch statistics",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Stream any link"
+    },
+    {
+      "subject": "Stream any link",
+      "predicate": "delivers",
+      "object": "The type of link is recognised as you paste it, and saved links keep a name and a picture."
+    },
+    {
+      "subject": "Stream any link",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Themes and quick first-run setup"
+    },
+    {
+      "subject": "Themes and quick first-run setup",
+      "predicate": "delivers",
+      "object": "Ready in a minute, and comfortable day or night."
+    },
+    {
+      "subject": "Themes and quick first-run setup",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "Plays almost any video"
+    },
+    {
+      "subject": "Plays almost any video",
+      "predicate": "delivers",
+      "object": "Fewer \"format not supported\" messages, even for old downloads and camera clips."
+    },
+    {
+      "subject": "Plays almost any video",
+      "predicate": "hasStatus",
+      "object": "Available"
+    },
+    {
+      "subject": "ZEB Player",
+      "predicate": "provides",
+      "object": "ZEB Share"
+    },
+    {
+      "subject": "ZEB Share",
+      "predicate": "delivers",
+      "object": "Fast transfer over Wi-Fi Direct, a hotspot or the same Wi-Fi, protected by a PIN, with automatic resend of damaged parts."
+    },
+    {
+      "subject": "ZEB Share",
+      "predicate": "hasStatus",
+      "object": "Available"
     }
   ]
 }
